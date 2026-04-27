@@ -1,0 +1,8 @@
+{
+  "name": "MediChain3",
+  "description": "A real-time drug interaction and counterfeit medicine detection system for clinics.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
